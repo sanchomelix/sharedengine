@@ -1,0 +1,10 @@
+{
+	"adminIds": [
+		123456,
+		789012
+	],
+	"notes": {
+		"123456": "BuilderBug",
+		"789012": "TestAccount"
+	}
+}
